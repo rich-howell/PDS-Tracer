@@ -1,0 +1,7 @@
+﻿namespace PDS_Tracer.NHS.Regions
+{
+    public abstract class Region
+    {
+        public abstract bool ContainsNumber(string nhsNumber);
+    }
+}

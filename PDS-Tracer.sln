@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PDS-Tracer.App", "PDS-Tracer.App\PDS-Tracer.App.csproj", "{8C239B35-1A25-4582-82FA-DB41E32FD59E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PDS-Tracer.NHS", "PDS-Tracer.NHS\PDS-Tracer.NHS.csproj", "{D73D716F-DD75-4AFB-ABC8-E5B3BB6E5D2E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8C239B35-1A25-4582-82FA-DB41E32FD59E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8C239B35-1A25-4582-82FA-DB41E32FD59E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8C239B35-1A25-4582-82FA-DB41E32FD59E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8C239B35-1A25-4582-82FA-DB41E32FD59E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D73D716F-DD75-4AFB-ABC8-E5B3BB6E5D2E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D73D716F-DD75-4AFB-ABC8-E5B3BB6E5D2E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D73D716F-DD75-4AFB-ABC8-E5B3BB6E5D2E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D73D716F-DD75-4AFB-ABC8-E5B3BB6E5D2E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
